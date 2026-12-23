@@ -1,0 +1,20 @@
+{
+  "name": "britive",
+  "package": "britive",
+  "version": "1.0.0",
+  "title": "مكتبة britive للغة APL",
+  "description": "مكتبة britive للغة APL. كلمات عربية للغة APL تلف حزمة britive.",
+  "entry": "britive_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "britive"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "britive"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-britive"
+}
